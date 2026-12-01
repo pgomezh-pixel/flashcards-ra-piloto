@@ -1,0 +1,9 @@
+PILOTO FLASHCARD RA — Psicología General
+1. Descomprime. Abre index.html para probar el modo alternativo. Para el visor GLB sirve los archivos por HTTP local (python -m http.server 8000) o HTTPS.
+2. Publicación gratuita posible: crea un repositorio público en GitHub, sube todos los archivos a la raíz, Settings > Pages > Deploy from a branch > main / root. Usa la URL que GitHub Pages indique. No subas material privado a un repositorio público.
+3. Abre qr.html en el sitio publicado. Genera y descarga el QR con la URL pública del index.html. Escanea desde un celular para verificar.
+4. En Rise 360 añade instrucciones, imagen QR y enlace directo al piloto. En Moodle puedes utilizar un recurso URL. El piloto no comunica notas ni progreso a LMS.
+5. Android: WebXR o Scene Viewer según dispositivo. iOS: Quick Look si el dispositivo y la conversión GLB son compatibles. Los visores nativos no conservan botones HTML; vuelve al navegador para el cuestionario. No se garantiza RA en todos los equipos.
+6. Requiere Internet para las librerías Model Viewer y QRCode.js. El modo 2D y el cuestionario usan archivos locales. No se recopilan datos.
+7. Pruebas recomendadas: cargar 3D, voltear dos veces, reiniciar, probar modo alternativo, responder incorrectamente y reintentar, responder correctamente, escanear QR, abrir RA y regresar.
+No se ha publicado el sitio ni probado cámara en equipos físicos. El QR definitivo depende de la URL publicada.

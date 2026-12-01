@@ -1,0 +1,9 @@
+PILOTO 02 — FLASHCARDS RA / AR.js + A-Frame
+1. En tu repositorio flashcards-ra-piloto crea una carpeta arjs. Sube TODOS los archivos del ZIP directamente dentro de arjs. No subas el ZIP sin extraer.
+2. Conserva la configuración Pages main / (root). URL prevista: https://pgomezh-pixel.github.io/flashcards-ra-piloto/arjs/
+3. Abre la URL en Chrome Android. QR_acceso.png apunta a esa URL prevista; solo funciona tras publicar. qr.html permite generar otro QR.
+4. Abre marcador.png en una computadora o imprímelo, con margen blanco y sin recortar. El QR no es el marcador.
+5. Pulsa Activar cámara RA, luego Iniciar realidad aumentada y concede permiso. Apunta al marcador. Voltea la tarjeta y abre Desafío.
+6. Si no detecta: evita reflejos, mantén bordes completos, cambia distancia, revisa cámara. Si falla, vuelve y usa la alternativa sin cámara.
+Tecnología: A-Frame 1.6.0, AR.js 3.4.7 desde CDN; necesita Internet y HTTPS. No requiere ARCore ni ARKit para marcador. Marcador personalizado con archivo .patt correspondiente. No hay registro de notas ni envío de imágenes programado por este piloto. No se ha probado cámara real ni la carga de CDN en este entorno.
+Documentación: https://ar-js-org.github.io/AR.js-Docs/marker-based/
